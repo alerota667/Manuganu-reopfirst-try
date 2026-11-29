@@ -1,0 +1,6 @@
+{
+  "name": "Manuganu Runner — Native Android 3D Platformer",
+  "description": "Complete native Android Kotlin + OpenGL ES 2.0/3.0 3D side-scrolling platformer project ready for Android Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
